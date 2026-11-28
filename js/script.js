@@ -1,5 +1,5 @@
 
-import { books } from "./data.js";
+import { books, members } from "./data.js";
 
 function getBookById(id) {
     let book = books.find(book => { return book.id == id });
@@ -37,4 +37,11 @@ function countBooksByStatus(status) {
     let count = booksFiltredByStatus.length
     return count
 }
-console.log(countBooksByStatus('Emprunté'));
+// console.log(countBooksByStatus('Emprunté'));
+
+function getActiveLoans(members) {
+    const activsLoans = members.filter(member =>{return member.status == 'En cours'});
+    return activsLoans;
+}
+
+console.log(getActiveLoans(members));

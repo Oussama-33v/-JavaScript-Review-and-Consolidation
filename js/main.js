@@ -8,6 +8,7 @@ const tableBody = document.getElementById('main-data')
             let tableRow = document.createElement('tr');
             let bookId = document.createElement('td');
             bookId.textContent = book.id
+            bookId.classList.add('p-4', 'font-bold')
 
             let bookName = document.createElement('td');
             bookName.textContent = book.title
@@ -30,5 +31,5 @@ const tableBody = document.getElementById('main-data')
         params*3
     }
     let x = name(3)
-    console.log(x);
+    // console.log(x);
     
